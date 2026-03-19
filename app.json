@@ -1,0 +1,32 @@
+{
+  "expo": {
+    "name": "Kinetic Stadium",
+    "slug": "kinetic-stadium",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0A0E13"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "ie.paddylabs.kineticstadium",
+      "buildNumber": "1"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0A0E13"
+      },
+      "package": "ie.paddylabs.kineticstadium",
+      "versionCode": 1
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    }
+
+  }
+}
