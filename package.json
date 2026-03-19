@@ -11,7 +11,7 @@
     "submit:ios": "eas submit --platform ios"
   },
   "dependencies": {
-    "expo": "~51.0.0",
+    "expo": "~55.0.8",
     "expo-status-bar": "~1.12.1",
     "expo-linear-gradient": "~13.0.2",
     "expo-haptics": "~13.0.1",
